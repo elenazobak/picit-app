@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://elenazobak.github.io/picit-app/sitemap.xml
